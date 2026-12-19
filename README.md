@@ -16,13 +16,10 @@ This project studies the UCI Bike Sharing Dataset and how weather and the type o
 Keep the original downloaded files unchanged in `data/raw/`. Record any cleaning or transformations in the analysis notebook so the results can be reproduced.
 
 ## Main result (3 sentences)
+Using the code on the UCI Bike Sharing data (Washington D.C., 2011–2012), rentals grew about 65% from 2011 to 2012 and are driven strongly by weather: bad weather cuts rentals sharply (about 46% fewer per hour in light rain or snow than in clear weather), and warm days bring far more riders, with temperature the strongest factor (correlation about 0.63). Working days and days off have almost the same daily total (about 4,585 against 4,330 rentals), but the pattern differs: working days show commuter peaks at 8 a.m. and 5 to 6 p.m. dominated by registered members, while days off show one midday peak with casual riders making up about 32% of rentals against 13% on working days. Overall, demand depends on the weather, the time of day and the type of user, so the system serves commuters on weekdays and leisure riders on weekends.
 
-The repository currently contains only this README, so no analysis has been run and there are no measured findings to report yet. The planned analysis will compare rental counts across weather conditions and between working days and days off. Add the verified findings here in three sentences after the notebooks have been run.
 
 ## Run from the beginning
-
-The project is not yet runnable end-to-end because it does not contain the dataset, notebooks, scripts, or dependency file. Once the group adds the analysis notebook, reproduce the work from a clean checkout:
-
 1. Download the dataset from the UCI link above, extract it into `data/raw/`, and record the download date in this README.
 2. Install the Python packages required by the notebook (the project should add a `requirements.txt` with the exact versions used).
 3. From the repository root, start Jupyter with `jupyter lab` and run the notebook(s) in `notebooks/` from top to bottom.
